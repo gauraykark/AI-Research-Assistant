@@ -1,0 +1,14 @@
+--- Research Output ---
+Timestamp:2026-08-15 15:08:17
+
+Formula One (F1) cars represent the pinnacle of motorsport engineering, combining cutting-edge aerodynamics, 
+advanced lightweight composite materials (predominantly carbon fiber), and highly sophisticated hybrid power units.
+Over the decades, F1 cars have evolved from simple front-engine machines with no downforce wings in the 1950s to complex technological marvels featuring turbochargers, energy recovery systems (ERS), and active aerodynamic regulations. 
+They are engineered to produce massive amounts of downforce, allowing them to corner at incredible speeds while withstanding extreme physical G-forces.
+
+
+--- Research Output ---
+Timestamp:2026-08-15 15:10:01
+
+Formula 1 (F1) cars represent the pinnacle of motorsport engineering, combining cutting-edge aerodynamics, advanced hybrid power units, and lightweight composite materials. Modern F1 cars feature carbon-fibre monocoques housing a 1.6-litre turbocharged V6 hybrid power unit coupled with energy recovery systems (ERS), producing massive horsepower and incredible thermal efficiency. Aerodynamics play a critical role, utilizing front and rear wings alongside ground effect tunnels to generate intense downforce, enabling extreme cornering speeds.
+
