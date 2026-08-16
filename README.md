@@ -4,6 +4,7 @@ A **practice project** built with Python, LangChain, and Gemini while learning a
 
 The assistant can research a given topic using **DuckDuckGo and Wikipedia**, generate a structured response using Pydantic, and save the research results to a timestamped `.txt` file.
 
+
 ### Tech Stack
 
 * Python
@@ -12,6 +13,7 @@ The assistant can research a given topic using **DuckDuckGo and Wikipedia**, gen
 * Pydantic
 * DuckDuckGo
 * Wikipedia
+
 
 ### What I Learned
 
