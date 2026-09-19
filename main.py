@@ -20,7 +20,7 @@ llm = ChatGoogleGenerativeAI(model="gemini-3.5-flash-lite")
 
 parser = PydanticOutputParser(pydantic_object=ResearchResponse)
 
-#prompt template
+# prompt template
 
 prompt = ChatPromptTemplate.from_messages(
     [
